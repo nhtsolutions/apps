@@ -1,0 +1,158 @@
+{
+  "slug": "solvetoscroll",
+  "name": "Solve to Scroll",
+  "developer": "Nhat Nguyen (NHT Solutions)",
+  "email": "solutionsnht@gmail.com",
+  "updated": "2026-12-03",
+  "accent": "#245A4E",
+  "summary": {
+    "en": "Solve to Scroll keeps everything on your iPhone: your chosen apps, puzzles and stats never leave the device. No account, no ads, no tracking.",
+    "vi": "Solve to Scroll giữ mọi thứ trên iPhone của bạn: ứng dụng đã chọn, đề đố và thống kê không rời khỏi thiết bị. Không tài khoản, không quảng cáo, không theo dõi."
+  },
+  "privacy": {
+    "en": [
+      [
+        "Who we are",
+        "Solve to Scroll is an iPhone app published by Nhat Nguyen (NHT Solutions). It locks the apps you choose until you solve a small Sudoku puzzle. This page explains what the app does with your data. Short version: it stays on your iPhone."
+      ],
+      [
+        "No account, no server",
+        "Solve to Scroll has no sign-in and we run no server for it. The apps you chose to lock, your puzzle progress, your statistics (times locked, unlocked, given up), your streak and your settings are stored only on your device, in the app's own storage and the App Group it shares with its Screen Time extensions. Deleting the app deletes all of it."
+      ],
+      [
+        "Screen Time",
+        "To lock apps the app uses Apple's Screen Time APIs (Family Controls, Managed Settings, Device Activity). You pick apps in Apple's own picker; the app only receives opaque tokens that stand for them. We cannot see which apps you picked, their names, or how long you use them, and none of this leaves your iPhone. You can revoke the permission at any time in Settings > Screen Time."
+      ],
+      [
+        "Notifications",
+        "When you tap Solve to unlock on a lock screen, the app posts a local notification so you can open the puzzle. These notifications are created on your device; nothing is sent to us."
+      ],
+      [
+        "Subscriptions",
+        "Solve to Scroll Pro is bought through Apple. We use RevenueCat (revenuecat.com) to check whether a subscription is active. RevenueCat receives an anonymous app user ID and your purchase receipt from Apple, not your name or email. Its handling is described in its own privacy policy."
+      ],
+      [
+        "What we do not do",
+        "No ads, no analytics or tracking SDKs, no advertising identifier, no data sold or shared for marketing, no profile of you. Solve to Scroll does not read what is inside the apps it locks."
+      ],
+      [
+        "Children",
+        "The app is not directed to children under 13 and we do not knowingly collect personal information from anyone."
+      ],
+      [
+        "Your choices and contact",
+        "Because we hold no personal data about you, there is nothing for us to export or delete; removing the app removes its data. For subscription data held by RevenueCat or questions about this policy write to solutionsnht@gmail.com. We will update this page if the app's data handling changes."
+      ]
+    ],
+    "vi": [
+      [
+        "Chúng tôi là ai",
+        "Solve to Scroll là ứng dụng iPhone do Nhat Nguyen (NHT Solutions) phát hành. Ứng dụng khoá những ứng dụng bạn chọn cho đến khi bạn giải một ô Sudoku nhỏ. Trang này giải thích ứng dụng xử lý dữ liệu của bạn thế nào. Nói ngắn gọn: dữ liệu ở lại trên iPhone của bạn."
+      ],
+      [
+        "Không tài khoản, không máy chủ",
+        "Solve to Scroll không có đăng nhập và chúng tôi không vận hành máy chủ nào cho nó. Danh sách ứng dụng bạn chọn khoá, tiến độ đề đố, thống kê (số lần bị chặn, mở khoá, bỏ cuộc), chuỗi ngày và cài đặt chỉ được lưu trên thiết bị của bạn, trong bộ nhớ của ứng dụng và App Group dùng chung với các tiện ích Screen Time. Xoá ứng dụng là xoá hết."
+      ],
+      [
+        "Thời gian sử dụng (Screen Time)",
+        "Để khoá ứng dụng, app dùng các API Screen Time của Apple (Family Controls, Managed Settings, Device Activity). Bạn chọn ứng dụng trong bộ chọn của Apple; app chỉ nhận về các mã ẩn danh đại diện cho chúng. Chúng tôi không thấy bạn chọn ứng dụng nào, tên của chúng hay bạn dùng bao lâu, và không có gì rời khỏi iPhone. Bạn có thể thu hồi quyền bất cứ lúc nào trong Cài đặt > Thời gian sử dụng."
+      ],
+      [
+        "Thông báo",
+        "Khi bạn chạm Giải đố để mở trên màn khoá, app tạo một thông báo cục bộ để bạn mở đề đố. Thông báo này được tạo ngay trên thiết bị, không gửi gì cho chúng tôi."
+      ],
+      [
+        "Đăng ký",
+        "Solve to Scroll Pro được mua qua Apple. Chúng tôi dùng RevenueCat (revenuecat.com) để kiểm tra gói đăng ký còn hiệu lực. RevenueCat nhận một mã người dùng ẩn danh và biên lai mua hàng từ Apple, không có tên hay email của bạn. Cách họ xử lý được nêu trong chính sách riêng của họ."
+      ],
+      [
+        "Chúng tôi không làm gì",
+        "Không quảng cáo, không SDK phân tích hay theo dõi, không dùng mã định danh quảng cáo, không bán hay chia sẻ dữ liệu cho tiếp thị, không lập hồ sơ về bạn. Solve to Scroll không đọc nội dung bên trong các ứng dụng nó khoá."
+      ],
+      [
+        "Trẻ em",
+        "Ứng dụng không hướng đến trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của bất kỳ ai."
+      ],
+      [
+        "Lựa chọn của bạn và liên hệ",
+        "Vì chúng tôi không giữ dữ liệu cá nhân nào về bạn nên không có gì để xuất hay xoá; gỡ ứng dụng là gỡ dữ liệu của nó. Với dữ liệu đăng ký do RevenueCat giữ hoặc câu hỏi về chính sách này, hãy viết đến solutionsnht@gmail.com. Chúng tôi sẽ cập nhật trang này nếu cách xử lý dữ liệu thay đổi."
+      ]
+    ]
+  },
+  "support": {
+    "en": {
+      "intro": "Questions, a lock that does not behave, or a purchase problem? Write to solutionsnht@gmail.com and we will reply within two working days. Please say which screen you were on and your iOS version.",
+      "faq": [
+        [
+          "How does it work?",
+          "Pick the apps you want to lock. When you open one, a lock screen appears with two buttons. Solve to unlock sends you a notification; tap it to open a Sudoku. Solve it and the apps open for a few minutes (5 on the free plan), then lock again. Give up closes the app and counts the time you kept. Each unlock in a day makes the next puzzle one step harder; tomorrow starts easy again."
+        ],
+        [
+          "The lock screen never appears.",
+          "Open Solve to Scroll > Today. Screen Time must be On and at least one app chosen. Screen Time needs an iPhone signed in to iCloud with Screen Time turned on in iOS Settings. Choosing the apps again in Settings > Apps to lock re-applies the lock."
+        ],
+        [
+          "I tapped Solve to unlock but nothing opened.",
+          "iOS does not let one app open another, so the lock screen sends a notification instead. Tap it. If notifications are off, turn them on in iOS Settings > Notifications > Solve to Scroll, or just open Solve to Scroll within 10 minutes and the puzzle opens by itself."
+        ],
+        [
+          "How long does an unlock last and can I change it?",
+          "Free: 5 minutes. Pro lets you choose 1, 3, 5, 10, 15, 30 or 60 minutes in Settings > Unlock time."
+        ],
+        [
+          "What does the free plan include?",
+          "Locking up to 2 apps or websites, Sudoku at 4×4, 6×6 and 9×9, statistics and streak. Pro adds any number of apps (including whole categories), your own unlock time and new puzzle types as they arrive."
+        ],
+        [
+          "How do I cancel or restore Pro?",
+          "Cancel in iOS Settings > your name > Subscriptions. To restore on a new iPhone, open Settings in the app and tap Restore purchases with the same Apple ID."
+        ],
+        [
+          "What counts as a streak day?",
+          "A day where you gave up at a lock or solved a puzzle. A missed day resets the streak."
+        ],
+        [
+          "What data do you keep?",
+          "None on a server. Everything stays on your iPhone. See the Privacy Policy."
+        ]
+      ]
+    },
+    "vi": {
+      "intro": "Có câu hỏi, khoá hoạt động chưa đúng hoặc vướng việc mua? Hãy viết đến solutionsnht@gmail.com, chúng tôi sẽ trả lời trong hai ngày làm việc. Vui lòng cho biết bạn đang ở màn hình nào và phiên bản iOS.",
+      "faq": [
+        [
+          "Ứng dụng hoạt động thế nào?",
+          "Chọn những ứng dụng bạn muốn khoá. Khi mở một ứng dụng, màn khoá hiện ra với hai nút. Giải đố để mở sẽ gửi cho bạn một thông báo; chạm vào để mở Sudoku. Giải xong các ứng dụng mở trong vài phút (5 phút ở gói miễn phí) rồi tự khoá lại. Bỏ cuộc sẽ đóng ứng dụng và tính là bạn đã giữ lại thời gian. Mỗi lần mở khoá trong ngày, đề tiếp theo khó hơn một bậc; sang ngày mới lại bắt đầu từ dễ."
+        ],
+        [
+          "Màn khoá không hiện ra.",
+          "Mở Solve to Scroll > Hôm nay. Thời gian sử dụng phải đang Bật và đã chọn ít nhất một ứng dụng. Screen Time cần iPhone đã đăng nhập iCloud và đã bật Thời gian sử dụng trong Cài đặt iOS. Chọn lại ứng dụng trong Cài đặt > Ứng dụng cần khoá để áp dụng lại khoá."
+        ],
+        [
+          "Tôi chạm Giải đố để mở nhưng không có gì mở ra.",
+          "iOS không cho một ứng dụng mở ứng dụng khác, nên màn khoá gửi một thông báo. Hãy chạm vào thông báo đó. Nếu thông báo đang tắt, bật lại trong Cài đặt iOS > Thông báo > Solve to Scroll, hoặc cứ mở Solve to Scroll trong vòng 10 phút, đề đố sẽ tự mở."
+        ],
+        [
+          "Mỗi lần mở khoá kéo dài bao lâu, đổi được không?",
+          "Miễn phí: 5 phút. Pro cho chọn 1, 3, 5, 10, 15, 30 hoặc 60 phút trong Cài đặt > Thời gian mở khoá."
+        ],
+        [
+          "Gói miễn phí có gì?",
+          "Khoá tối đa 2 ứng dụng hoặc trang web, Sudoku 4×4, 6×6 và 9×9, thống kê và chuỗi ngày. Pro thêm: số ứng dụng không giới hạn (kể cả cả danh mục), tự chọn thời gian mở và các loại đố mới khi ra mắt."
+        ],
+        [
+          "Huỷ hoặc khôi phục Pro thế nào?",
+          "Huỷ trong Cài đặt iOS > tên của bạn > Đăng ký. Để khôi phục trên iPhone mới, mở Cài đặt trong ứng dụng và chạm Khôi phục giao dịch bằng cùng Apple ID."
+        ],
+        [
+          "Thế nào là một ngày của chuỗi?",
+          "Một ngày bạn bỏ cuộc trước màn khoá hoặc giải một đề. Bỏ lỡ một ngày thì chuỗi về 0."
+        ],
+        [
+          "Các bạn lưu dữ liệu gì?",
+          "Không có gì trên máy chủ. Mọi thứ ở lại trên iPhone của bạn. Xem Chính sách quyền riêng tư."
+        ]
+      ]
+    }
+  }
+}
