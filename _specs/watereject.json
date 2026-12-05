@@ -1,0 +1,142 @@
+{
+  "slug": "watereject",
+  "name": "Water Eject",
+  "developer": "Nhat Nguyen (NHT Solutions)",
+  "email": "solutionsnht@gmail.com",
+  "updated": "2026-12-06",
+  "accent": "#0A84FF",
+  "summary": {
+    "en": "Water Eject collects no personal data. It has no accounts, no ads and no tracking, and nothing leaves your device except purchases handled by Apple.",
+    "vi": "Water Eject không thu thập dữ liệu cá nhân. Không tài khoản, không quảng cáo, không theo dõi; không có gì rời khỏi thiết bị ngoại trừ giao dịch mua do Apple xử lý."
+  },
+  "privacy": {
+    "en": [
+      [
+        "Who we are",
+        "Water Eject is an iPhone utility that plays a speaker tone sweep and a vibration to help clear water from the speaker grille. It is published by Nhat Nguyen (NHT Solutions)."
+      ],
+      [
+        "What stays on the device",
+        "A few settings, such as the selected mode, how many cycles you completed and whether Pro is unlocked, are stored on your device. We never receive them."
+      ],
+      [
+        "What we do not collect",
+        "The app has no accounts and does not ask for your name, email address, location, contacts, photos or advertising identifier. It does not use the camera and does not record audio: the microphone is never accessed. There are no ads and no analytics, tracking or advertising SDKs."
+      ],
+      [
+        "Purchases",
+        "Water Eject Pro is offered as an in-app purchase: a weekly subscription with a 3-day free trial, or a one-time lifetime purchase. Payments are processed by Apple through the App Store. We do not receive your payment details or Apple Account; the app only checks on your device, through Apple's StoreKit, whether Pro is unlocked. Subscriptions renew automatically until you cancel them in Settings > Apple Account > Subscriptions."
+      ],
+      [
+        "Sound and volume",
+        "The tone is played through the iPhone speaker. With Pro, the app raises the system volume to the maximum while a cycle runs and restores your previous volume afterwards. Keep the phone away from your ears while it plays, and stop if the sound is uncomfortable."
+      ],
+      [
+        "Sharing",
+        "We do not sell, rent or share any data, because we do not collect any."
+      ],
+      [
+        "Deleting data",
+        "Deleting the app removes everything it stored on your device."
+      ],
+      [
+        "Changes",
+        "If this policy changes, we will update this page and the date above."
+      ]
+    ],
+    "vi": [
+      [
+        "Chúng tôi là ai",
+        "Water Eject là app tiện ích cho iPhone, phát dải âm thanh và rung để giúp đẩy nước ra khỏi lỗ loa. App do Nhat Nguyen (NHT Solutions) phát hành."
+      ],
+      [
+        "Dữ liệu lưu trên máy",
+        "Một vài cài đặt như chế độ đang chọn, số chu kỳ đã hoàn thành và việc Pro đã mở khoá hay chưa được lưu trên thiết bị của bạn. Chúng tôi không nhận các dữ liệu này."
+      ],
+      [
+        "Không thu thập",
+        "App không có tài khoản và không hỏi tên, email, vị trí, danh bạ, ảnh hay mã quảng cáo. App không dùng camera và không ghi âm: micro không bao giờ được truy cập. Không có quảng cáo, không SDK phân tích, theo dõi hay quảng cáo."
+      ],
+      [
+        "Mua hàng",
+        "Water Eject Pro được bán dưới dạng mua trong app: gói tuần có 3 ngày dùng thử miễn phí, hoặc mua một lần trọn đời. Thanh toán do Apple xử lý qua App Store. Chúng tôi không nhận thông tin thanh toán hay tài khoản Apple của bạn; app chỉ kiểm tra ngay trên máy, qua StoreKit của Apple, xem Pro đã mở khoá chưa. Gói tuần tự gia hạn cho đến khi bạn huỷ trong Cài đặt > Tài khoản Apple > Đăng ký."
+      ],
+      [
+        "Âm thanh và âm lượng",
+        "Âm thanh phát qua loa iPhone. Với Pro, app tăng âm lượng hệ thống lên tối đa trong lúc chạy một chu kỳ rồi khôi phục âm lượng cũ. Hãy để máy xa tai khi đang phát và dừng lại nếu thấy khó chịu."
+      ],
+      [
+        "Chia sẻ",
+        "Chúng tôi không bán, cho thuê hay chia sẻ dữ liệu nào, vì chúng tôi không thu thập dữ liệu."
+      ],
+      [
+        "Xoá dữ liệu",
+        "Gỡ app sẽ xoá mọi thứ app đã lưu trên thiết bị."
+      ],
+      [
+        "Thay đổi",
+        "Khi chính sách thay đổi, chúng tôi cập nhật trang này và ngày ở trên."
+      ]
+    ]
+  },
+  "support": {
+    "en": {
+      "intro": "Questions or a problem? Email us and we usually reply within two working days.",
+      "faq": [
+        [
+          "Does it need the internet?",
+          "No. The sound and vibration work offline. The internet is only used when you buy or restore Pro."
+        ],
+        [
+          "Does it always remove the water?",
+          "No tool can promise that. The tone and vibration can help push water out of the speaker grille. If the speaker still sounds muffled, let the phone dry in open air and try again. Do not use heat."
+        ],
+        [
+          "Why does Auto Sweep stop after 10 seconds?",
+          "The free preview plays Auto Sweep for 10 seconds. Pro unlocks the full 30-second cycle, Deep Bass, High Pulse and the maximum volume boost."
+        ],
+        [
+          "How do I restore my purchase?",
+          "Open Settings > Restore Purchases, or tap Restore on the Pro screen, while signed in with the Apple Account that bought it."
+        ],
+        [
+          "How do I cancel the weekly plan?",
+          "iPhone Settings > your name > Subscriptions > Water Eject > Cancel. Cancel at least 24 hours before the end of the period."
+        ],
+        [
+          "The sound is too quiet.",
+          "Turn the volume up, take off the case, unplug headphones and make sure no Bluetooth device is connected. Pro raises the volume to the maximum automatically."
+        ]
+      ]
+    },
+    "vi": {
+      "intro": "Có câu hỏi hoặc gặp lỗi? Gửi email cho chúng tôi, thường trả lời trong hai ngày làm việc.",
+      "faq": [
+        [
+          "App có cần mạng không?",
+          "Không. Âm thanh và rung chạy offline. Mạng chỉ dùng khi bạn mua hoặc khôi phục Pro."
+        ],
+        [
+          "App có luôn đẩy hết nước không?",
+          "Không công cụ nào hứa được điều đó. Âm thanh và rung có thể giúp đẩy nước ra khỏi lỗ loa. Nếu loa vẫn rè, hãy để máy khô tự nhiên ngoài không khí rồi thử lại. Không dùng nhiệt."
+        ],
+        [
+          "Sao Auto Sweep dừng sau 10 giây?",
+          "Bản miễn phí chạy thử Auto Sweep 10 giây. Pro mở khoá chu kỳ 30 giây đầy đủ, Deep Bass, High Pulse và tăng âm lượng tối đa."
+        ],
+        [
+          "Khôi phục giao dịch thế nào?",
+          "Mở Cài đặt > Restore Purchases, hoặc chạm Restore ở màn Pro, khi đang đăng nhập đúng tài khoản Apple đã mua."
+        ],
+        [
+          "Huỷ gói tuần thế nào?",
+          "Cài đặt iPhone > tên bạn > Đăng ký > Water Eject > Huỷ. Huỷ trước khi hết kỳ ít nhất 24 giờ."
+        ],
+        [
+          "Âm thanh nhỏ quá.",
+          "Tăng âm lượng, tháo ốp, rút tai nghe và tắt kết nối Bluetooth. Pro tự tăng âm lượng lên tối đa."
+        ]
+      ]
+    }
+  }
+}
