@@ -1,0 +1,158 @@
+{
+  "slug": "wattpulse",
+  "name": "WattPulse",
+  "developer": "Nhat Nguyen (NHT Solutions)",
+  "email": "solutionsnht@gmail.com",
+  "updated": "2026-12-07",
+  "accent": "#FF5722",
+  "summary": {
+    "en": "WattPulse collects no personal data. Charging tests, cable profiles and battery reports stay on your iPhone and are never sent to us or anyone else.",
+    "vi": "WattPulse không thu thập dữ liệu cá nhân. Kết quả đo, hồ sơ cáp và báo cáo pin chỉ nằm trên iPhone của bạn, không gửi cho chúng tôi hay bất kỳ ai."
+  },
+  "privacy": {
+    "en": [
+      [
+        "Who we are",
+        "WattPulse is made by Nhat Nguyen (NHT Solutions). Contact: solutionsnht@gmail.com."
+      ],
+      [
+        "What stays on the device",
+        "Charging test results, the names you give your cables and chargers, and the battery report you import are stored only on your iPhone. They are removed when you delete the app."
+      ],
+      [
+        "What we do not collect",
+        "WattPulse has no account, no analytics, no advertising and no tracking. It makes no network requests of its own and does not collect your name, contacts, location, device identifiers or usage data."
+      ],
+      [
+        "Battery data the app reads",
+        "While the app is open it reads the battery level, charging state, thermal state and Low Power Mode setting that iOS makes available to every app, plus the iPhone model identifier, to estimate charging power. These readings are used on the device and are not stored beyond your saved test results."
+      ],
+      [
+        "Analytics file you import",
+        "If you choose to share an Analytics file from iOS Settings with WattPulse, the app reads battery values (cycle count, capacity, health, temperature) from it on your iPhone. The file is not uploaded anywhere, and only the battery values are kept."
+      ],
+      [
+        "Purchases",
+        "Purchases and subscriptions are handled by Apple through the App Store. We do not receive your payment details. Apple tells the app only whether WattPulse Pro is active."
+      ],
+      [
+        "Children's privacy",
+        "WattPulse is not directed at children and collects no data from anyone."
+      ],
+      [
+        "Sharing",
+        "We do not sell or share any data, because we do not receive any."
+      ],
+      [
+        "Deleting data",
+        "Swipe to delete individual test results or cable profiles in the app, or delete the app to remove everything."
+      ],
+      [
+        "Changes",
+        "If this policy changes, the new version will be posted on this page with a new date."
+      ]
+    ],
+    "vi": [
+      [
+        "Chúng tôi là ai",
+        "WattPulse do Nhat Nguyen (NHT Solutions) phát triển. Liên hệ: solutionsnht@gmail.com."
+      ],
+      [
+        "Dữ liệu nằm trên máy",
+        "Kết quả đo sạc, tên bạn đặt cho cáp và củ sạc, cùng báo cáo pin bạn nhập chỉ được lưu trên iPhone của bạn và bị xóa khi bạn xóa ứng dụng."
+      ],
+      [
+        "Những gì chúng tôi không thu thập",
+        "WattPulse không có tài khoản, không phân tích, không quảng cáo và không theo dõi. Ứng dụng không tự gửi yêu cầu mạng nào và không thu thập tên, danh bạ, vị trí, mã định danh thiết bị hay dữ liệu sử dụng."
+      ],
+      [
+        "Dữ liệu pin ứng dụng đọc",
+        "Khi đang mở, ứng dụng đọc mức pin, trạng thái sạc, trạng thái nhiệt và chế độ nguồn điện thấp mà iOS cung cấp cho mọi ứng dụng, cùng mã đời iPhone, để ước tính công suất sạc. Các số đo này chỉ dùng trên máy và không được lưu ngoài kết quả đo bạn giữ lại."
+      ],
+      [
+        "Tệp Analytics bạn nhập",
+        "Nếu bạn chia sẻ một tệp Analytics từ Cài đặt iOS cho WattPulse, ứng dụng đọc các thông số pin (số chu kỳ, dung lượng, sức khỏe, nhiệt độ) ngay trên iPhone. Tệp không được tải lên đâu cả, và chỉ các thông số pin được giữ lại."
+      ],
+      [
+        "Mua hàng",
+        "Giao dịch mua và gói đăng ký do Apple xử lý qua App Store. Chúng tôi không nhận thông tin thanh toán của bạn. Apple chỉ cho ứng dụng biết WattPulse Pro có đang hoạt động hay không."
+      ],
+      [
+        "Quyền riêng tư của trẻ em",
+        "WattPulse không hướng đến trẻ em và không thu thập dữ liệu của bất kỳ ai."
+      ],
+      [
+        "Chia sẻ",
+        "Chúng tôi không bán hay chia sẻ dữ liệu, vì chúng tôi không nhận dữ liệu nào."
+      ],
+      [
+        "Xóa dữ liệu",
+        "Vuốt để xóa từng kết quả đo hoặc hồ sơ cáp trong ứng dụng, hoặc xóa ứng dụng để xóa toàn bộ."
+      ],
+      [
+        "Thay đổi",
+        "Nếu chính sách này thay đổi, bản mới sẽ được đăng tại trang này kèm ngày cập nhật."
+      ]
+    ]
+  },
+  "support": {
+    "en": {
+      "intro": "Questions or problems with WattPulse? Email solutionsnht@gmail.com and we will reply within two business days.",
+      "faq": [
+        [
+          "Why are the watts marked with ~?",
+          "iOS does not let apps read current or voltage sensors. WattPulse estimates power from how fast your battery percentage rises, your iPhone model's battery capacity and the screen brightness. The numbers are best for comparing cables and chargers on the same iPhone."
+        ],
+        [
+          "Why can't I start a test above 80%?",
+          "iOS slows charging near full to protect the battery, so a test above 80% would grade every charger poorly. Let the battery drop below 80% and try again."
+        ],
+        [
+          "Why does a test take several minutes?",
+          "The battery level changes in 1% steps, and each step takes 20–100 seconds depending on the charger. A test needs a few steps to give a reliable grade."
+        ],
+        [
+          "How do I get the battery report?",
+          "Open Settings › Privacy & Security › Analytics & Improvements › Analytics Data, open the newest Analytics file, tap Share and choose WattPulse. 'Share iPhone Analytics' must have been on for at least a day."
+        ],
+        [
+          "How do I restore my purchase?",
+          "Open Settings in WattPulse and tap Restore Purchases, or tap Restore on the Pro screen."
+        ],
+        [
+          "How do I cancel the subscription?",
+          "Open the Settings app › your name › Subscriptions › WattPulse Pro, at least 24 hours before the renewal date."
+        ]
+      ]
+    },
+    "vi": {
+      "intro": "Có câu hỏi hoặc gặp lỗi với WattPulse? Gửi email tới solutionsnht@gmail.com, chúng tôi sẽ trả lời trong hai ngày làm việc.",
+      "faq": [
+        [
+          "Vì sao số watt có dấu ~?",
+          "iOS không cho ứng dụng đọc cảm biến dòng hay điện áp. WattPulse ước tính công suất từ tốc độ tăng % pin, dung lượng pin theo đời iPhone và độ sáng màn hình. Các con số phù hợp nhất để so sánh cáp và củ sạc trên cùng một iPhone."
+        ],
+        [
+          "Vì sao không đo được khi pin trên 80%?",
+          "iOS tự giảm tốc độ sạc khi pin gần đầy để bảo vệ pin, nên đo trên 80% sẽ khiến mọi củ sạc bị chấm thấp. Hãy để pin xuống dưới 80% rồi đo lại."
+        ],
+        [
+          "Vì sao một lần đo mất vài phút?",
+          "Mức pin thay đổi theo bước 1%, mỗi bước mất 20–100 giây tùy củ sạc. Cần vài bước để chấm điểm đáng tin cậy."
+        ],
+        [
+          "Lấy báo cáo pin thế nào?",
+          "Mở Cài đặt › Quyền riêng tư & Bảo mật › Phân tích & Cải tiến › Dữ liệu phân tích, mở tệp Analytics mới nhất, chạm Chia sẻ và chọn WattPulse. Mục 'Chia sẻ phân tích iPhone' cần được bật ít nhất một ngày trước đó."
+        ],
+        [
+          "Khôi phục giao dịch thế nào?",
+          "Mở Cài đặt trong WattPulse và chạm Khôi Phục Gói, hoặc chạm Khôi Phục trên màn hình Pro."
+        ],
+        [
+          "Hủy gói đăng ký thế nào?",
+          "Mở ứng dụng Cài đặt › tên của bạn › Đăng ký › WattPulse Pro, ít nhất 24 giờ trước ngày gia hạn."
+        ]
+      ]
+    }
+  }
+}
