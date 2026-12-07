@@ -6,8 +6,8 @@
   "updated": "2026-12-07",
   "accent": "#FF5722",
   "summary": {
-    "en": "WattPulse collects no personal data. Charging tests, cable profiles and battery reports stay on your iPhone and are never sent to us or anyone else.",
-    "vi": "WattPulse không thu thập dữ liệu cá nhân. Kết quả đo, hồ sơ cáp và báo cáo pin chỉ nằm trên iPhone của bạn, không gửi cho chúng tôi hay bất kỳ ai."
+    "en": "WattPulse for iPhone collects no personal data. WattPulse for Android shows ads from Google AdMob, which uses your device's advertising ID; you can choose your ad settings in the app. Charging tests and battery data stay on your device.",
+    "vi": "WattPulse cho iPhone không thu thập dữ liệu cá nhân. WattPulse cho Android hiển thị quảng cáo của Google AdMob, có dùng mã quảng cáo của thiết bị; bạn chọn được cài đặt quảng cáo ngay trong ứng dụng. Kết quả đo và dữ liệu pin chỉ nằm trên thiết bị của bạn."
   },
   "privacy": {
     "en": [
@@ -21,11 +21,15 @@
       ],
       [
         "What we do not collect",
-        "WattPulse has no account, no analytics, no advertising and no tracking. It makes no network requests of its own and does not collect your name, contacts, location, device identifiers or usage data."
+        "WattPulse has no account and no analytics of its own. The iPhone app has no ads and makes no network requests of its own. Apart from the Android ads described below, WattPulse does not collect your name, contacts, location or usage data."
+      ],
+      [
+        "Ads on Android",
+        "The free Android version shows a banner from Google AdMob. Google may collect and use your device's advertising ID, IP address and app interaction data to show and measure ads, as described in Google's policy at https://policies.google.com/technologies/ads. Where the law requires it (for example in the EEA, UK and Switzerland), the app asks for your consent first; you can change it any time under Battery Report › Ad Privacy. You can also reset or delete your advertising ID in Android Settings › Privacy › Ads. WattPulse itself does not receive or store this data."
       ],
       [
         "Battery data the app reads",
-        "While the app is open it reads the battery level, charging state, thermal state and Low Power Mode setting that iOS makes available to every app, plus the iPhone model identifier, to estimate charging power. These readings are used on the device and are not stored beyond your saved test results."
+        "While the app is open it reads the battery level, charging state, thermal state and Low Power Mode setting that iOS makes available to every app, plus the iPhone model identifier, to estimate charging power. These readings are used on the device and are not stored beyond your saved test results. On Android it also reads the battery current, voltage and temperature that Android makes available to every app."
       ],
       [
         "Analytics file you import",
@@ -33,7 +37,7 @@
       ],
       [
         "Purchases",
-        "Purchases and subscriptions are handled by Apple through the App Store. We do not receive your payment details. Apple tells the app only whether WattPulse Pro is active."
+        "On iPhone, purchases and subscriptions are handled by Apple through the App Store. We do not receive your payment details. Apple tells the app only whether WattPulse Pro is active."
       ],
       [
         "Children's privacy",
@@ -41,7 +45,7 @@
       ],
       [
         "Sharing",
-        "We do not sell or share any data, because we do not receive any."
+        "We do not sell or share any data, because we do not receive any. On Android, Google AdMob processes advertising data as described above."
       ],
       [
         "Deleting data",
@@ -63,11 +67,15 @@
       ],
       [
         "Những gì chúng tôi không thu thập",
-        "WattPulse không có tài khoản, không phân tích, không quảng cáo và không theo dõi. Ứng dụng không tự gửi yêu cầu mạng nào và không thu thập tên, danh bạ, vị trí, mã định danh thiết bị hay dữ liệu sử dụng."
+        "WattPulse không có tài khoản và không tự phân tích người dùng. Bản iPhone không có quảng cáo và không tự gửi yêu cầu mạng nào. Ngoài quảng cáo trên Android nêu dưới đây, WattPulse không thu thập tên, danh bạ, vị trí hay dữ liệu sử dụng của bạn."
+      ],
+      [
+        "Quảng cáo trên Android",
+        "Bản Android miễn phí hiển thị một banner của Google AdMob. Google có thể thu thập và dùng mã quảng cáo của thiết bị, địa chỉ IP và dữ liệu tương tác trong ứng dụng để hiển thị và đo lường quảng cáo, theo chính sách tại https://policies.google.com/technologies/ads. Ở nơi luật yêu cầu (ví dụ EEA, Anh và Thụy Sĩ), ứng dụng hỏi ý bạn trước; bạn đổi lựa chọn bất cứ lúc nào tại Báo Cáo Pin › Quyền Riêng Tư QC. Bạn cũng có thể đặt lại hoặc xoá mã quảng cáo trong Cài đặt Android › Quyền riêng tư › Quảng cáo. Bản thân WattPulse không nhận hay lưu dữ liệu này."
       ],
       [
         "Dữ liệu pin ứng dụng đọc",
-        "Khi đang mở, ứng dụng đọc mức pin, trạng thái sạc, trạng thái nhiệt và chế độ nguồn điện thấp mà iOS cung cấp cho mọi ứng dụng, cùng mã đời iPhone, để ước tính công suất sạc. Các số đo này chỉ dùng trên máy và không được lưu ngoài kết quả đo bạn giữ lại."
+        "Khi đang mở, ứng dụng đọc mức pin, trạng thái sạc, trạng thái nhiệt và chế độ nguồn điện thấp mà iOS cung cấp cho mọi ứng dụng, cùng mã đời iPhone, để ước tính công suất sạc. Các số đo này chỉ dùng trên máy và không được lưu ngoài kết quả đo bạn giữ lại. Trên Android, ứng dụng còn đọc dòng điện, điện áp và nhiệt độ pin mà Android cung cấp cho mọi ứng dụng."
       ],
       [
         "Tệp Analytics bạn nhập",
@@ -75,7 +83,7 @@
       ],
       [
         "Mua hàng",
-        "Giao dịch mua và gói đăng ký do Apple xử lý qua App Store. Chúng tôi không nhận thông tin thanh toán của bạn. Apple chỉ cho ứng dụng biết WattPulse Pro có đang hoạt động hay không."
+        "Trên iPhone, giao dịch mua và gói đăng ký do Apple xử lý qua App Store. Chúng tôi không nhận thông tin thanh toán của bạn. Apple chỉ cho ứng dụng biết WattPulse Pro có đang hoạt động hay không."
       ],
       [
         "Quyền riêng tư của trẻ em",
@@ -83,7 +91,7 @@
       ],
       [
         "Chia sẻ",
-        "Chúng tôi không bán hay chia sẻ dữ liệu, vì chúng tôi không nhận dữ liệu nào."
+        "Chúng tôi không bán hay chia sẻ dữ liệu, vì chúng tôi không nhận dữ liệu nào. Trên Android, Google AdMob xử lý dữ liệu quảng cáo như mô tả ở trên."
       ],
       [
         "Xóa dữ liệu",
