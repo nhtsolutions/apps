@@ -1,0 +1,150 @@
+{
+  "slug": "fakecall",
+  "name": "Escape Call",
+  "developer": "Nhat Nguyen (NHT Solutions)",
+  "email": "solutionsnht@gmail.com",
+  "updated": "2026-12-08",
+  "accent": "#25A244",
+  "summary": {
+    "en": "Escape Call keeps your callers, recordings and clips on your iPhone. We have no accounts and no server. Ads are shown by Google AdMob, and purchases go through the App Store and RevenueCat.",
+    "vi": "Escape Call lưu người gọi, câu ghi âm và clip ngay trên iPhone của bạn. Chúng tôi không có tài khoản hay máy chủ riêng. Quảng cáo do Google AdMob hiển thị, mua hàng qua App Store và RevenueCat."
+  },
+  "privacy": {
+    "en": [
+      [
+        "Who we are",
+        "Escape Call (shown on the Home Screen as \"Mobile\") is a fake incoming call app for iPhone, published by Nhat Nguyen (NHT Solutions). It shows a simulated call so you can step out of a meeting or an awkward moment. This policy covers the iPhone app."
+      ],
+      [
+        "What stays on your iPhone",
+        "The callers you create (a name and an optional number), the voice line you record to play when you answer, the video clips you pick or record for fake video calls (Pro), your settings, and counters the app uses to decide when an ad may be shown. All of this is stored in the app's private storage. We have no accounts and no server of our own, and we never receive it."
+      ],
+      [
+        "Microphone and camera",
+        "The microphone is used only while you record the voice line for a caller. The camera is used only when you record a caller clip, and to show your own picture in the small window of a fake video call. Nothing from the microphone or camera is uploaded; the fake video call is not a real call and nobody else sees it."
+      ],
+      [
+        "Calls and notifications",
+        "Fake calls are shown with Apple's CallKit and are not added to your Recents. If the app is suspended before the scheduled time, a local notification on your iPhone lets you start the call. No call is placed and no phone number is contacted."
+      ],
+      [
+        "Advertising",
+        "The free version shows ads through Google AdMob. Google and its advertising partners may collect and process data such as your device's advertising identifier, IP address, approximate location derived from the IP address, device and app information, and how you interact with ads, in order to show and measure ads and to prevent fraud. Where the law requires it (for example in the EEA, the United Kingdom and Switzerland), the app asks for your choice first, and you can change it under Settings > Privacy options. The app also asks for permission before the advertising identifier is used for tracking; you can change this in the iOS Settings app. Buying Pro removes all ads, and the ad SDK is then not started. How Google uses data: https://policies.google.com/technologies/partner-sites"
+      ],
+      [
+        "Purchases",
+        "Pro is a one-time in-app purchase processed by Apple. We use RevenueCat to confirm purchases and restore them: RevenueCat receives a random identifier created by the app, your purchase history from the App Store and basic device and app information. It does not receive your name, email address or payment details. RevenueCat privacy policy: https://www.revenuecat.com/privacy"
+      ],
+      [
+        "Children",
+        "Escape Call is not directed at children under 13 and does not knowingly collect personal data from them."
+      ],
+      [
+        "Deleting data",
+        "Deleting a caller removes its recording and clips. Uninstalling the app deletes everything it stored on your iPhone."
+      ],
+      [
+        "Changes",
+        "If this policy changes, the new version is published at this address with a new date."
+      ],
+      [
+        "Contact",
+        "solutionsnht@gmail.com"
+      ]
+    ],
+    "vi": [
+      [
+        "Chúng tôi là ai",
+        "Escape Call (trên màn hình chính hiện tên \"Mobile\") là app cuộc gọi giả cho iPhone, do Nhat Nguyen (NHT Solutions) phát hành. App hiện một cuộc gọi mô phỏng để bạn có cớ rời cuộc họp hay một tình huống khó xử. Chính sách này áp dụng cho app trên iPhone."
+      ],
+      [
+        "Dữ liệu lưu trên iPhone",
+        "Người gọi bạn tạo (tên và số điện thoại tuỳ chọn), câu nói bạn ghi âm để phát khi nghe máy, clip video bạn chọn hoặc quay cho cuộc gọi video giả (Pro), cài đặt, và bộ đếm để quyết định khi nào được hiện quảng cáo. Tất cả nằm trong bộ nhớ riêng của app. Chúng tôi không có tài khoản hay máy chủ riêng và không nhận các dữ liệu này."
+      ],
+      [
+        "Micro và camera",
+        "Micro chỉ dùng khi bạn ghi câu nói cho người gọi. Camera chỉ dùng khi bạn quay clip người gọi và để hiện hình bạn trong khung nhỏ của cuộc gọi video giả. Không có gì từ micro hay camera được tải lên; cuộc gọi video giả không phải cuộc gọi thật và không ai khác thấy."
+      ],
+      [
+        "Cuộc gọi và thông báo",
+        "Cuộc gọi giả hiện qua CallKit của Apple và không lưu vào mục Gần đây. Nếu app bị tạm dừng trước giờ hẹn, một thông báo cục bộ trên iPhone cho bạn bắt đầu cuộc gọi. App không thực hiện cuộc gọi thật và không liên lạc số điện thoại nào."
+      ],
+      [
+        "Quảng cáo",
+        "Bản miễn phí hiện quảng cáo qua Google AdMob. Google và đối tác quảng cáo có thể thu thập và xử lý dữ liệu như mã quảng cáo của thiết bị, địa chỉ IP, vị trí ước lượng từ IP, thông tin thiết bị và app, cách bạn tương tác với quảng cáo, để hiển thị, đo lường quảng cáo và chống gian lận. Ở nơi luật yêu cầu (ví dụ EEA, Vương quốc Anh, Thuỵ Sĩ), app hỏi lựa chọn của bạn trước và bạn đổi được trong Cài đặt > Tuỳ chọn quyền riêng tư. App cũng xin phép trước khi dùng mã quảng cáo để theo dõi; bạn đổi được trong ứng dụng Cài đặt của iOS. Mua Pro thì bỏ toàn bộ quảng cáo và SDK quảng cáo không được khởi động. Cách Google dùng dữ liệu: https://policies.google.com/technologies/partner-sites"
+      ],
+      [
+        "Mua hàng",
+        "Pro là gói mua một lần trong app, do Apple xử lý thanh toán. Chúng tôi dùng RevenueCat để xác nhận và khôi phục giao dịch: RevenueCat nhận một mã ngẫu nhiên do app tạo, lịch sử mua từ App Store và thông tin cơ bản về thiết bị, app. RevenueCat không nhận tên, email hay thông tin thanh toán của bạn. Chính sách của RevenueCat: https://www.revenuecat.com/privacy"
+      ],
+      [
+        "Trẻ em",
+        "Escape Call không dành cho trẻ dưới 13 tuổi và không cố ý thu thập dữ liệu cá nhân của trẻ."
+      ],
+      [
+        "Xoá dữ liệu",
+        "Xoá một người gọi sẽ xoá câu ghi âm và clip của người đó. Gỡ app sẽ xoá mọi thứ app đã lưu trên iPhone."
+      ],
+      [
+        "Thay đổi",
+        "Nếu chính sách thay đổi, bản mới được đăng ở địa chỉ này kèm ngày cập nhật mới."
+      ],
+      [
+        "Liên hệ",
+        "solutionsnht@gmail.com"
+      ]
+    ]
+  },
+  "support": {
+    "en": {
+      "intro": "Escape Call shows a realistic incoming call on your iPhone at the time you choose, even on the Lock Screen. Questions or problems: write to solutionsnht@gmail.com.",
+      "faq": [
+        [
+          "The call didn't ring.",
+          "Focus / Do Not Disturb can silence it: allow the app in your Focus settings. Also allow notifications for the app, so the backup notification can start the call if iOS suspended the app."
+        ],
+        [
+          "Why does the call say \"Mobile\"?",
+          "The app's name on the Home Screen is \"Mobile\" so the incoming call looks ordinary."
+        ],
+        [
+          "How do I start a call without opening the app?",
+          "Add the \"Fake Call\" shortcut in the Shortcuts app, then trigger it with Back Tap (Settings > Accessibility > Touch > Back Tap) or the Action Button."
+        ],
+        [
+          "I bought Pro on another iPhone.",
+          "Open Settings in the app and tap Restore purchases."
+        ],
+        [
+          "How do I change my ad privacy choices?",
+          "Settings in the app > Privacy options. Tracking permission is in the iOS Settings app."
+        ]
+      ]
+    },
+    "vi": {
+      "intro": "Escape Call hiện một cuộc gọi đến trông như thật trên iPhone vào lúc bạn chọn, kể cả khi đang khoá màn hình. Câu hỏi hay lỗi: gửi về solutionsnht@gmail.com.",
+      "faq": [
+        [
+          "Cuộc gọi không đổ chuông.",
+          "Chế độ Tập trung / Không làm phiền có thể tắt tiếng: cho phép app trong cài đặt Tập trung. Bật thông báo cho app để thông báo dự phòng bắt đầu cuộc gọi khi iOS tạm dừng app."
+        ],
+        [
+          "Sao cuộc gọi hiện chữ \"Mobile\"?",
+          "Tên app trên màn hình chính là \"Mobile\" để cuộc gọi đến trông bình thường."
+        ],
+        [
+          "Gọi giả mà không cần mở app?",
+          "Thêm phím tắt \"Gọi giả\" trong app Phím tắt, rồi gán vào Chạm vào mặt sau (Cài đặt > Trợ năng > Cảm ứng > Chạm vào mặt sau) hoặc nút Tác vụ."
+        ],
+        [
+          "Tôi đã mua Pro trên iPhone khác.",
+          "Mở Cài đặt trong app và bấm Khôi phục mua hàng."
+        ],
+        [
+          "Đổi lựa chọn quyền riêng tư quảng cáo ở đâu?",
+          "Cài đặt trong app > Tuỳ chọn quyền riêng tư. Quyền theo dõi nằm trong ứng dụng Cài đặt của iOS."
+        ]
+      ]
+    }
+  }
+}
