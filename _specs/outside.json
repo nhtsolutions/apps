@@ -1,0 +1,182 @@
+{
+  "slug": "outside",
+  "name": "Outside",
+  "developer": "Nhat Nguyen (NHT Solutions)",
+  "email": "solutionsnht@gmail.com",
+  "updated": "2026-12-09",
+  "accent": "#FF3B30",
+  "summary": {
+    "en": "Outside uses your location on your phone to know when you reach a pickup spot. It never uploads a location track: during an active pickup it shares only your distance to the spot with the person you are picking up.",
+    "vi": "Outside dùng vị trí ngay trên điện thoại để biết khi bạn tới chỗ đón. Ứng dụng không bao giờ tải lên hành trình: khi đang đón, nó chỉ chia sẻ khoảng cách từ bạn tới chỗ đón cho người được đón."
+  },
+  "privacy": {
+    "en": [
+      [
+        "Who we are",
+        "Outside is a pickup app for iPhone published by Nhat Nguyen (NHT Solutions). It rings or notifies the person you are picking up when you get close. This policy covers the Outside app and its server."
+      ],
+      [
+        "Location",
+        "Outside asks for location access to watch the pickup zone around the spots you save. \"Always\" access lets iOS wake the app when you enter a zone around a scheduled pickup time, so the alert goes out while your phone is in your pocket. Your GPS position is processed on your phone. We never store a location track. During an active pickup the app sends your distance to the pickup spot (and the moment you enter the zone) to our server, so the person you are picking up can see it."
+      ],
+      [
+        "Account and pairing",
+        "Pairing with another person uses Sign in with Apple. We keep an account identifier from Apple and the display name you choose; we do not use your email address. When you pair, each of you sees the other's display name, and the person being picked up shares the pickup spot they pinned (a name and map coordinates). You can use Outside for local pickups without an account."
+      ],
+      [
+        "Pickups and trips",
+        "Pickup plans (person, spot, time, days, alert style) are stored on your phone and, for paired people, on our server so both phones stay in sync. Trips store when they started, when the zone was entered, the distance shown to the other person and their reply (\"Coming\" or \"+5 min\")."
+      ],
+      [
+        "Notifications and Live Activities",
+        "To ring the other phone we store Apple push tokens for your device and for Live Activities, and send pushes through Apple Push Notification service."
+      ],
+      [
+        "Purchases",
+        "Outside Pro is sold through the App Store. RevenueCat processes the subscription status for us, identified by your Outside account id. We never see your payment details."
+      ],
+      [
+        "Ads",
+        "Free users see ads from Google AdMob: a banner on the Home screen and occasionally a full-screen ad after a finished trip, never during a trip. Google may collect device identifiers, coarse location from your IP address and ad interactions to show and measure ads. In the European Economic Area and the UK you are asked for consent first (Google User Messaging Platform), and the advertising identifier is only used if you allow tracking when iOS asks. Change your choice in Settings > Ad privacy choices. Google's policy: https://policies.google.com/privacy. Outside Pro has no ads."
+      ],
+      [
+        "Sharing",
+        "We share data only with the person you are paired with (as described above) and with the services that run Outside: our hosting provider, Apple (Sign in with Apple, push notifications), RevenueCat (purchases) and Google (ads for free users). We do not sell personal data."
+      ],
+      [
+        "Keeping and deleting data",
+        "Settings > Delete account deletes your account, pairings, plans and trip history from our server and signs you out. Deleting the app removes the data stored on your phone. Trip records are kept only while your account exists."
+      ],
+      [
+        "Children",
+        "Outside is not directed to children under 13 and we do not knowingly collect their personal information."
+      ],
+      [
+        "Changes and contact",
+        "We will update this page before a version that changes how data is used is released. Questions: solutionsnht@gmail.com."
+      ]
+    ],
+    "vi": [
+      [
+        "Chúng tôi là ai",
+        "Outside là ứng dụng đưa đón cho iPhone do Nhat Nguyen (NHT Solutions) phát hành. Ứng dụng đổ chuông hoặc gửi thông báo cho người bạn đón khi bạn tới gần. Chính sách này áp dụng cho ứng dụng Outside và máy chủ của nó."
+      ],
+      [
+        "Vị trí",
+        "Outside xin quyền vị trí để theo dõi vùng đón quanh những chỗ bạn đã lưu. Quyền \"Luôn luôn\" cho phép iOS đánh thức ứng dụng khi bạn vào vùng gần giờ đón đã đặt, để cảnh báo được gửi đi khi điện thoại vẫn trong túi. Vị trí GPS được xử lý trên điện thoại của bạn. Chúng tôi không lưu hành trình. Khi đang có lượt đón, ứng dụng gửi khoảng cách từ bạn tới chỗ đón (và lúc bạn vào vùng) lên máy chủ để người được đón nhìn thấy."
+      ],
+      [
+        "Tài khoản và ghép đôi",
+        "Ghép đôi với người khác dùng Đăng nhập bằng Apple. Chúng tôi giữ mã tài khoản từ Apple và tên hiển thị bạn chọn; không dùng địa chỉ email. Khi ghép đôi, hai bên thấy tên hiển thị của nhau, và người được đón chia sẻ chỗ đón họ đã ghim (tên và tọa độ trên bản đồ). Bạn có thể dùng Outside cho lượt đón trên máy mà không cần tài khoản."
+      ],
+      [
+        "Lượt đón và chuyến đi",
+        "Lịch đón (người, chỗ, giờ, ngày, kiểu báo) lưu trên điện thoại và, với người đã ghép đôi, trên máy chủ để hai máy luôn khớp nhau. Chuyến đi lưu thời điểm bắt đầu, lúc vào vùng, khoảng cách hiển thị cho người kia và câu trả lời của họ (\"Xuống ngay\" hoặc \"+5 phút\")."
+      ],
+      [
+        "Thông báo và Live Activity",
+        "Để đổ chuông máy kia, chúng tôi lưu mã push của thiết bị và của Live Activity, và gửi thông báo qua dịch vụ Apple Push Notification."
+      ],
+      [
+        "Mua hàng",
+        "Outside Pro được bán qua App Store. RevenueCat xử lý trạng thái gói đăng ký cho chúng tôi, theo mã tài khoản Outside của bạn. Chúng tôi không bao giờ thấy thông tin thanh toán."
+      ],
+      [
+        "Quảng cáo",
+        "Người dùng miễn phí thấy quảng cáo Google AdMob: một banner ở màn hình chính và thỉnh thoảng một quảng cáo toàn màn hình sau khi kết thúc chuyến, không bao giờ trong lúc đang đón. Google có thể thu thập mã thiết bị, vị trí gần đúng theo địa chỉ IP và tương tác với quảng cáo để hiển thị và đo lường quảng cáo. Ở Khu vực kinh tế châu Âu và Anh, bạn được hỏi đồng ý trước (Google User Messaging Platform), và mã quảng cáo chỉ được dùng nếu bạn cho phép theo dõi khi iOS hỏi. Đổi lựa chọn trong Cài đặt > Tùy chọn quyền riêng tư cho quảng cáo. Chính sách của Google: https://policies.google.com/privacy. Outside Pro không có quảng cáo."
+      ],
+      [
+        "Chia sẻ",
+        "Chúng tôi chỉ chia sẻ dữ liệu với người bạn đã ghép đôi (như trên) và với các dịch vụ vận hành Outside: nhà cung cấp máy chủ, Apple (Đăng nhập bằng Apple, thông báo), RevenueCat (mua hàng) và Google (quảng cáo cho người dùng miễn phí). Chúng tôi không bán dữ liệu cá nhân."
+      ],
+      [
+        "Lưu giữ và xóa dữ liệu",
+        "Cài đặt > Xóa tài khoản sẽ xóa tài khoản, các cặp ghép đôi, lịch đón và lịch sử chuyến đi khỏi máy chủ và đăng xuất bạn. Gỡ ứng dụng sẽ xóa dữ liệu trên điện thoại. Lịch sử chuyến đi chỉ được giữ khi tài khoản còn tồn tại."
+      ],
+      [
+        "Trẻ em",
+        "Outside không dành cho trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập thông tin cá nhân của trẻ."
+      ],
+      [
+        "Thay đổi và liên hệ",
+        "Chúng tôi sẽ cập nhật trang này trước khi phát hành phiên bản thay đổi cách dùng dữ liệu. Câu hỏi: solutionsnht@gmail.com."
+      ]
+    ]
+  },
+  "support": {
+    "en": {
+      "intro": "Need help with Outside? Email solutionsnht@gmail.com and we will reply within two working days.",
+      "faq": [
+        [
+          "Why does Outside need \"Always\" location?",
+          "So iOS can wake Outside when you enter a pickup zone while the app is closed. It is only used around your scheduled pickups and during a pickup you started. With \"While Using\" the alert only goes out while Outside is open."
+        ],
+        [
+          "The other person didn't get rung. Why?",
+          "They need Outside installed, to have accepted your invite and to allow notifications. A loud ring is an Outside Pro feature; without it they get a normal notification. Focus modes can hold notifications unless Time Sensitive notifications are allowed for Outside."
+        ],
+        [
+          "I was already inside the zone when the pickup time came.",
+          "iOS only reports entering a zone, not being in it. Hold the power button on Home (\"Hold to go\") to send the alert right away."
+        ],
+        [
+          "How do I invite someone?",
+          "Settings > Invite someone, then share the link or show the QR code. They open it, sign in with Apple and pin the spot where they wait."
+        ],
+        [
+          "How do I restore Outside Pro?",
+          "Settings > Restore purchases, or RESTORE on the Outside Pro screen, signed in with the same Apple ID."
+        ],
+        [
+          "How do I cancel my subscription?",
+          "Settings > Manage subscription, or the Subscriptions page of your Apple ID in the Settings app."
+        ],
+        [
+          "How do I change my ad privacy choices?",
+          "Settings > Ad privacy choices (shown where consent applies). Tracking can also be turned off in iOS Settings > Privacy & Security > Tracking."
+        ],
+        [
+          "How do I delete my account?",
+          "Settings > Delete account. It removes your account, pairings, plans and trips from our server."
+        ]
+      ]
+    },
+    "vi": {
+      "intro": "Cần hỗ trợ về Outside? Gửi email tới solutionsnht@gmail.com, chúng tôi trả lời trong vòng hai ngày làm việc.",
+      "faq": [
+        [
+          "Vì sao Outside cần vị trí \"Luôn luôn\"?",
+          "Để iOS đánh thức Outside khi bạn vào vùng đón lúc ứng dụng đang đóng. Quyền này chỉ dùng quanh giờ đón đã đặt và khi bạn đang chạy một lượt đón. Với \"Khi dùng ứng dụng\", cảnh báo chỉ gửi được khi Outside đang mở."
+        ],
+        [
+          "Người kia không bị đổ chuông. Vì sao?",
+          "Họ cần cài Outside, đã nhận lời mời của bạn và cho phép thông báo. Chuông to là tính năng Outside Pro; nếu không có, họ nhận thông báo thường. Chế độ Tập trung có thể giữ thông báo lại nếu chưa cho phép thông báo Nhạy cảm thời gian cho Outside."
+        ],
+        [
+          "Tôi đã ở sẵn trong vùng lúc đến giờ đón.",
+          "iOS chỉ báo khi bạn đi vào vùng, không báo khi đang ở trong vùng. Giữ nút nguồn ở màn hình chính (\"Giữ để đi\") để gửi cảnh báo ngay."
+        ],
+        [
+          "Mời người khác thế nào?",
+          "Cài đặt > Mời một người, rồi chia sẻ link hoặc cho quét mã QR. Họ mở link, đăng nhập bằng Apple và ghim chỗ đứng chờ."
+        ],
+        [
+          "Khôi phục Outside Pro thế nào?",
+          "Cài đặt > Khôi phục giao dịch, hoặc KHÔI PHỤC trên màn hình Outside Pro, với cùng Apple ID đã mua."
+        ],
+        [
+          "Hủy gói đăng ký thế nào?",
+          "Cài đặt > Quản lý gói đăng ký, hoặc mục Đăng ký trong Apple ID ở ứng dụng Cài đặt."
+        ],
+        [
+          "Đổi lựa chọn quyền riêng tư quảng cáo thế nào?",
+          "Cài đặt > Tùy chọn quyền riêng tư cho quảng cáo (hiện ở nơi cần xin đồng ý). Có thể tắt theo dõi trong Cài đặt iOS > Quyền riêng tư & Bảo mật > Theo dõi."
+        ],
+        [
+          "Xóa tài khoản thế nào?",
+          "Cài đặt > Xóa tài khoản. Tài khoản, các cặp ghép đôi, lịch đón và chuyến đi sẽ bị xóa khỏi máy chủ."
+        ]
+      ]
+    }
+  }
+}
