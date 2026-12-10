@@ -1,0 +1,174 @@
+{
+  "slug": "bao",
+  "name": "Bao – Học tiếng Trung HSK",
+  "developer": "Nhat Nguyen (NHT Solutions)",
+  "email": "solutionsnht@gmail.com",
+  "updated": "2026-12-10",
+  "accent": "#b8442f",
+  "summary": {
+    "en": "Bao helps Vietnamese speakers learn HSK 1–6 Chinese vocabulary through Sino-Vietnamese (Hán Việt) readings. You can learn as a guest with everything kept on your phone; signing in only syncs your progress. Free users see Google AdMob ads. We never sell your data.",
+    "vi": "Bao giúp người Việt học từ vựng tiếng Trung HSK 1–6 qua âm Hán Việt. Bạn có thể học ở chế độ khách, mọi dữ liệu nằm trên điện thoại; đăng nhập chỉ để đồng bộ tiến độ. Người dùng miễn phí sẽ thấy quảng cáo Google AdMob. Chúng tôi không bán dữ liệu của bạn."
+  },
+  "privacy": {
+    "en": [
+      [
+        "Overview",
+        "Bao is a Chinese vocabulary app for Vietnamese speakers, published by Nhat Nguyen (NHT Solutions). This policy explains what data Bao processes and the choices you have."
+      ],
+      [
+        "Guest mode",
+        "No account is needed. As a guest, your lessons, review schedule, XP, streak and settings are stored only on your device and are not sent to our server."
+      ],
+      [
+        "Account and sync (optional)",
+        "If you sign in with Apple or Google, we receive your account identifier, email address and name (as shared by Apple or Google). We store them together with your learning progress (lessons, review schedule, XP, streak, bookmarks) on our server so it can be synchronized between your devices. We also record your Bao Pro subscription status, which Apple sends to our server, to unlock Pro on every device."
+      ],
+      [
+        "Advertising",
+        "Free users see ads from Google AdMob (banner, interstitial and optional rewarded ads). Before ads load, Bao asks for consent through Google's User Messaging Platform where required, and then shows Apple's App Tracking Transparency prompt. Google may collect your device's advertising identifier (only if you allow tracking), approximate location derived from your IP address, ad interaction data, and crash and performance diagnostics, to show and measure ads. See Google's policy: https://policies.google.com/technologies/ads. You can change your ad consent in Bao under Hồ sơ › Privacy options. Bao Pro removes all ads."
+      ],
+      [
+        "Purchases",
+        "Subscriptions are processed by Apple. We never see your payment details."
+      ],
+      [
+        "What we do not do",
+        "We do not sell personal data, and we do not use your learning data for advertising. Bao does not request your contacts, photos, precise location or microphone."
+      ],
+      [
+        "Storage and security",
+        "Data is sent over encrypted HTTPS connections and stored on servers operated for Bao. Access tokens are kept in the iOS Keychain on your device."
+      ],
+      [
+        "Retention and deletion",
+        "Account data is kept while your account exists. Delete your account in the app at Hồ sơ › Xóa tài khoản: this permanently deletes your account and synced data from our server and revokes the Sign in with Apple token. Data on your device is removed too. You can also ask for deletion by email."
+      ],
+      [
+        "Children",
+        "Bao is not directed to children under 13 and we do not knowingly collect personal data from them."
+      ],
+      [
+        "Changes",
+        "If this policy changes, we will update this page and the date above."
+      ],
+      [
+        "Contact",
+        "Questions about privacy or your data: solutionsnht@gmail.com."
+      ]
+    ],
+    "vi": [
+      [
+        "Tổng quan",
+        "Bao là app học từ vựng tiếng Trung cho người Việt, do Nhat Nguyen (NHT Solutions) phát hành. Chính sách này giải thích Bao xử lý dữ liệu gì và bạn có những lựa chọn nào."
+      ],
+      [
+        "Chế độ khách",
+        "Bạn không cần tài khoản. Ở chế độ khách, bài học, lịch ôn tập, XP, chuỗi ngày học và cài đặt chỉ lưu trên máy của bạn, không gửi lên server."
+      ],
+      [
+        "Tài khoản và đồng bộ (không bắt buộc)",
+        "Nếu bạn đăng nhập bằng Apple hoặc Google, chúng tôi nhận mã định danh tài khoản, email và tên (theo những gì Apple hoặc Google chia sẻ). Chúng tôi lưu các thông tin này cùng tiến độ học (bài học, lịch ôn, XP, chuỗi ngày học, từ đánh dấu) trên server để đồng bộ giữa các máy của bạn. Chúng tôi cũng lưu trạng thái gói Bao Pro do Apple gửi về để mở Pro trên mọi máy."
+      ],
+      [
+        "Quảng cáo",
+        "Người dùng miễn phí thấy quảng cáo Google AdMob (banner, quảng cáo toàn màn hình và quảng cáo có thưởng do bạn chọn xem). Trước khi tải quảng cáo, Bao xin đồng ý qua User Messaging Platform của Google ở nơi luật yêu cầu, rồi hiện hộp thoại App Tracking Transparency của Apple. Google có thể thu thập mã quảng cáo của thiết bị (chỉ khi bạn cho phép theo dõi), vị trí gần đúng suy ra từ địa chỉ IP, dữ liệu tương tác với quảng cáo, dữ liệu lỗi và hiệu năng, để hiển thị và đo lường quảng cáo. Xem chính sách của Google: https://policies.google.com/technologies/ads. Bạn đổi lựa chọn quảng cáo trong Bao tại Hồ sơ › Tùy chọn quyền riêng tư. Bao Pro tắt toàn bộ quảng cáo."
+      ],
+      [
+        "Mua hàng",
+        "Gói đăng ký do Apple xử lý. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn."
+      ],
+      [
+        "Những việc chúng tôi không làm",
+        "Chúng tôi không bán dữ liệu cá nhân và không dùng dữ liệu học tập của bạn cho quảng cáo. Bao không xin quyền truy cập danh bạ, ảnh, vị trí chính xác hay micro."
+      ],
+      [
+        "Lưu trữ và bảo mật",
+        "Dữ liệu được gửi qua kết nối HTTPS mã hóa và lưu trên server vận hành cho Bao. Token đăng nhập được giữ trong Keychain của iOS trên máy bạn."
+      ],
+      [
+        "Lưu giữ và xóa dữ liệu",
+        "Dữ liệu tài khoản được giữ khi tài khoản còn tồn tại. Xóa tài khoản ngay trong app tại Hồ sơ › Xóa tài khoản: thao tác này xóa vĩnh viễn tài khoản và dữ liệu đã đồng bộ trên server, đồng thời thu hồi token Sign in with Apple. Dữ liệu trên máy cũng bị xóa. Bạn cũng có thể yêu cầu xóa qua email."
+      ],
+      [
+        "Trẻ em",
+        "Bao không dành cho trẻ dưới 13 tuổi và chúng tôi không cố ý thu thập dữ liệu cá nhân của trẻ."
+      ],
+      [
+        "Thay đổi",
+        "Nếu chính sách thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở trên."
+      ],
+      [
+        "Liên hệ",
+        "Câu hỏi về quyền riêng tư hoặc dữ liệu của bạn: solutionsnht@gmail.com."
+      ]
+    ]
+  },
+  "support": {
+    "en": {
+      "intro": "Need help with Bao? Email solutionsnht@gmail.com and we usually reply within 2 business days. Please include your iPhone model and iOS version.",
+      "faq": [
+        [
+          "Do I need an account?",
+          "No. Tap \"Để sau\" (Later) on the welcome screen to learn as a guest. Sign in with Apple or Google only if you want to sync progress between devices."
+        ],
+        [
+          "What does Bao Pro include?",
+          "HSK 3–6, no ads, unlimited daily review and one streak freeze per week. Monthly or yearly; the yearly plan has a 1-week free trial."
+        ],
+        [
+          "How do I restore or cancel a subscription?",
+          "Restore: open the paywall and tap \"Khôi phục giao dịch\". Cancel: iPhone Settings › your name › Subscriptions › Bao, at least 24 hours before the period ends."
+        ],
+        [
+          "How do I delete my account?",
+          "Hồ sơ › Xóa tài khoản. This permanently deletes your account and synced data from our server."
+        ],
+        [
+          "A Hán Việt reading or meaning looks wrong",
+          "Email us the word and what you expected. We review every report and fix the content in the next update."
+        ],
+        [
+          "Where does the vocabulary come from?",
+          "HSK 2.0 word lists from complete-hsk-vocabulary (MIT License, Copyright (c) 2026 Yanis Zafirópulos). Hán Việt readings from hanviet-pinyin-wordlist (MIT License, Copyright (c) 2024 Phong Phan). Both are used under the MIT License: permission is granted free of charge to use, copy, modify, merge, publish and distribute, provided the copyright notice and permission notice are included; the data is provided \"as is\", without warranty of any kind. Vietnamese meanings and example sentences were written for Bao. Fonts: Be Vietnam Pro and Noto Serif SC (SIL Open Font License)."
+        ],
+        [
+          "Terms of use",
+          "Bao uses Apple's standard End User License Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        ]
+      ]
+    },
+    "vi": {
+      "intro": "Cần hỗ trợ khi dùng Bao? Gửi email tới solutionsnht@gmail.com, chúng tôi thường trả lời trong 2 ngày làm việc. Vui lòng ghi kèm đời iPhone và phiên bản iOS.",
+      "faq": [
+        [
+          "Có cần tài khoản không?",
+          "Không. Bấm \"Để sau\" ở màn hình chào để học ở chế độ khách. Chỉ đăng nhập Apple hoặc Google khi muốn đồng bộ tiến độ giữa các máy."
+        ],
+        [
+          "Bao Pro gồm những gì?",
+          "Mở HSK 3–6, không quảng cáo, ôn tập không giới hạn và mỗi tuần một lần đóng băng chuỗi ngày học. Gói tháng hoặc gói năm; gói năm có 1 tuần dùng thử miễn phí."
+        ],
+        [
+          "Khôi phục hoặc hủy gói thế nào?",
+          "Khôi phục: mở màn hình Bao Pro và bấm \"Khôi phục giao dịch\". Hủy: Cài đặt iPhone › tên của bạn › Đăng ký › Bao, ít nhất 24 giờ trước khi hết kỳ."
+        ],
+        [
+          "Xóa tài khoản thế nào?",
+          "Hồ sơ › Xóa tài khoản. Thao tác này xóa vĩnh viễn tài khoản và dữ liệu đã đồng bộ trên server."
+        ],
+        [
+          "Âm Hán Việt hoặc nghĩa của một từ có vẻ sai",
+          "Gửi email cho chúng tôi từ đó và cách bạn nghĩ là đúng. Chúng tôi xem mọi góp ý và sửa nội dung ở bản cập nhật sau."
+        ],
+        [
+          "Danh sách từ lấy từ đâu?",
+          "Danh sách từ HSK 2.0 từ complete-hsk-vocabulary (giấy phép MIT, Copyright (c) 2026 Yanis Zafirópulos). Âm Hán Việt từ hanviet-pinyin-wordlist (giấy phép MIT, Copyright (c) 2024 Phong Phan). Cả hai dùng theo giấy phép MIT: được dùng, sao chép, sửa đổi, phân phối miễn phí với điều kiện giữ thông báo bản quyền và giấy phép; dữ liệu được cung cấp nguyên trạng, không kèm bảo đảm. Nghĩa tiếng Việt và câu ví dụ được soạn riêng cho Bao. Font: Be Vietnam Pro và Noto Serif SC (SIL Open Font License)."
+        ],
+        [
+          "Điều khoản sử dụng",
+          "Bao dùng Thỏa thuận cấp phép người dùng cuối (EULA) chuẩn của Apple: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+        ]
+      ]
+    }
+  }
+}
