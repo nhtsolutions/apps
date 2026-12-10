@@ -1,0 +1,150 @@
+{
+  "slug": "kivirally",
+  "name": "Kivi Rally",
+  "developer": "Nhat Nguyen (NHT Solutions)",
+  "email": "solutionsnht@gmail.com",
+  "updated": "2026-12-10",
+  "accent": "#2E6B4F",
+  "summary": {
+    "en": "Kivi Rally is an offline rally game. It has no account, no ads and no analytics, and we run no server: your progress stays on your iPhone and in your own iCloud. We never see or sell your data.",
+    "vi": "Kivi Rally là game đua rally chơi offline. Game không có tài khoản, không quảng cáo, không thống kê hành vi và chúng tôi không có server: tiến độ nằm trên iPhone và trong iCloud của chính bạn. Chúng tôi không xem và không bán dữ liệu của bạn."
+  },
+  "privacy": {
+    "en": [
+      [
+        "Who we are",
+        "Kivi Rally is published by Nhat Nguyen (NHT Solutions). This policy explains what the game stores and where."
+      ],
+      [
+        "What stays on your iPhone",
+        "Your coins, cars, paints, stage times, medals, ghost replays of your best runs and your settings are saved in a file inside the app on your iPhone."
+      ],
+      [
+        "iCloud backup",
+        "If iCloud is on, the game also keeps a copy of that save in iCloud key-value storage, so your progress can follow you to another iPhone or iPad signed in with the same Apple Account. This copy is stored by Apple in your iCloud account. It never reaches us and we cannot read it."
+      ],
+      [
+        "What we do not collect",
+        "No account, no name, email or phone number, no location, no contacts, no photos, no microphone, no advertising identifier. There are no ads, no analytics and no tracking SDKs in the game."
+      ],
+      [
+        "Motion, controllers and voice",
+        "Tilt steering reads the iPhone's motion sensor only while you race and only if you turn it on. Game controllers and the co-driver voice (the iOS speech synthesizer) also work entirely on the device. Nothing from them is recorded or sent anywhere."
+      ],
+      [
+        "Purchases",
+        "Coin packs and the Starter Pack are sold through Apple's App Store; Apple handles payment and we never see your payment details. The game may use RevenueCat (revenuecat.com) to confirm purchases. RevenueCat then receives a random ID created by the app, your purchase records and basic technical information such as the iOS version and App Store country, but not your name, email or payment details. RevenueCat privacy policy: https://www.revenuecat.com/privacy"
+      ],
+      [
+        "Children",
+        "The game has no ads, accounts, chat or social features. We do not knowingly collect personal data from anyone, including children."
+      ],
+      [
+        "Deleting data",
+        "Deleting the app removes the save on your iPhone. The iCloud copy belongs to your Apple Account; you can stop it by turning off iCloud for Kivi Rally in Settings › your name › iCloud. Because nothing reaches us, there is nothing for us to delete, but email us if you need help."
+      ],
+      [
+        "Changes",
+        "If this policy changes, we will update this page and the date above."
+      ]
+    ],
+    "vi": [
+      [
+        "Chúng tôi là ai",
+        "Kivi Rally do Nhat Nguyen (NHT Solutions) phát hành. Chính sách này giải thích game lưu những gì và lưu ở đâu."
+      ],
+      [
+        "Dữ liệu nằm trên iPhone",
+        "Coin, xe, màu sơn, thời gian từng chặng, huy chương, bản ghi ghost của lượt chạy tốt nhất và cài đặt được lưu trong một file bên trong app trên iPhone của bạn."
+      ],
+      [
+        "Sao lưu iCloud",
+        "Nếu bật iCloud, game giữ thêm một bản sao của file lưu trong iCloud key-value storage, để tiến độ theo bạn sang iPhone hoặc iPad khác đăng nhập cùng Apple Account. Bản sao này do Apple lưu trong tài khoản iCloud của bạn. Nó không bao giờ đến chỗ chúng tôi và chúng tôi không đọc được."
+      ],
+      [
+        "Những gì chúng tôi không thu thập",
+        "Không tài khoản, không tên, email hay số điện thoại, không vị trí, không danh bạ, không ảnh, không micro, không mã quảng cáo. Game không có quảng cáo, không có công cụ thống kê và không có SDK theo dõi."
+      ],
+      [
+        "Cảm biến, tay cầm và giọng đọc",
+        "Lái bằng nghiêng máy chỉ đọc cảm biến chuyển động khi bạn đang đua và chỉ khi bạn bật tính năng này. Tay cầm chơi game và giọng co-driver (bộ đọc giọng nói của iOS) cũng chạy hoàn toàn trên máy. Không có gì từ chúng được ghi lại hay gửi đi."
+      ],
+      [
+        "Mua hàng",
+        "Gói coin và Starter Pack được bán qua App Store của Apple; Apple xử lý thanh toán và chúng tôi không bao giờ thấy thông tin thanh toán của bạn. Game có thể dùng RevenueCat (revenuecat.com) để xác nhận giao dịch. Khi đó RevenueCat nhận một mã ngẫu nhiên do app tạo, lịch sử mua hàng và vài thông tin kỹ thuật như phiên bản iOS và quốc gia App Store, nhưng không nhận tên, email hay thông tin thanh toán. Chính sách của RevenueCat: https://www.revenuecat.com/privacy"
+      ],
+      [
+        "Trẻ em",
+        "Game không có quảng cáo, tài khoản, chat hay tính năng mạng xã hội. Chúng tôi không cố ý thu thập dữ liệu cá nhân của bất kỳ ai, kể cả trẻ em."
+      ],
+      [
+        "Xoá dữ liệu",
+        "Xoá app sẽ xoá file lưu trên iPhone. Bản sao trong iCloud thuộc Apple Account của bạn; bạn có thể ngừng đồng bộ bằng cách tắt iCloud cho Kivi Rally trong Cài đặt › tên bạn › iCloud. Vì không có dữ liệu nào đến chỗ chúng tôi nên chúng tôi không có gì để xoá, nhưng cứ email nếu bạn cần giúp."
+      ],
+      [
+        "Thay đổi",
+        "Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở trên."
+      ]
+    ]
+  },
+  "support": {
+    "en": {
+      "intro": "Questions, a bug or a stage you can't finish? Email us and we usually reply within two working days. Telling us your iPhone model and the stage number helps.",
+      "faq": [
+        [
+          "How do I drive?",
+          "Use the left and right buttons to steer, P for the handbrake and the red button to brake. Gas is automatic by default; turn off Auto-gas in Settings to press the gas yourself. You can also steer by tilting the phone (Settings › Tilt steering) or play with an MFi, Xbox or PlayStation controller."
+        ],
+        [
+          "How do I get my progress on a new iPhone?",
+          "Sign in with the same Apple Account and keep iCloud on for Kivi Rally. Open the game once on each device while online and your coins, cars and times sync."
+        ],
+        [
+          "How do I restore a purchase?",
+          "Open Settings › Restore purchases, or tap Restore purchases at the bottom of the Shop, while signed in with the Apple Account that bought it. The Starter Pack gives the Ilves GT back. Coin packs are used up when bought, so they cannot be restored, but the coins are part of your save and travel with iCloud."
+        ],
+        [
+          "I paid but the coins did not arrive.",
+          "Close the game completely and open it again. If the coins are still missing, email us the date of the purchase and the receipt Apple sent you, and we will sort it out."
+        ],
+        [
+          "The game feels slow or the phone gets warm.",
+          "In Settings, turn off 120 fps and Shadows. Closing other apps also helps on older iPhones."
+        ],
+        [
+          "Can I turn off the co-driver voice or the music?",
+          "Yes, both are switches in Settings."
+        ]
+      ]
+    },
+    "vi": {
+      "intro": "Có câu hỏi, gặp lỗi hay kẹt ở một chặng? Gửi email cho chúng tôi, thường trả lời trong hai ngày làm việc. Ghi kèm đời iPhone và số chặng sẽ giúp xử lý nhanh hơn.",
+      "faq": [
+        [
+          "Lái xe thế nào?",
+          "Dùng nút trái và phải để lái, P để kéo phanh tay, nút đỏ để phanh. Mặc định xe tự tăng ga; tắt Tự tăng ga trong Cài đặt nếu muốn tự nhấn ga. Bạn cũng có thể lái bằng cách nghiêng máy (Cài đặt › Lái bằng nghiêng máy) hoặc dùng tay cầm MFi, Xbox hay PlayStation."
+        ],
+        [
+          "Chuyển tiến độ sang iPhone mới thế nào?",
+          "Đăng nhập cùng Apple Account và bật iCloud cho Kivi Rally. Mở game trên mỗi máy một lần khi có mạng, coin, xe và thành tích sẽ đồng bộ."
+        ],
+        [
+          "Khôi phục giao dịch thế nào?",
+          "Mở Cài đặt › Khôi phục giao dịch, hoặc chạm Khôi phục giao dịch ở cuối Cửa hàng, khi đang đăng nhập đúng Apple Account đã mua. Starter Pack sẽ trả lại xe Ilves GT. Gói coin dùng hết ngay khi mua nên không khôi phục được, nhưng coin nằm trong file lưu và đi theo iCloud."
+        ],
+        [
+          "Đã trả tiền mà chưa nhận coin.",
+          "Tắt hẳn game rồi mở lại. Nếu vẫn thiếu coin, gửi email kèm ngày mua và biên nhận Apple gửi cho bạn, chúng tôi sẽ xử lý."
+        ],
+        [
+          "Game chạy chậm hoặc máy nóng.",
+          "Trong Cài đặt, tắt 120 fps và Bóng đổ. Đóng bớt app khác cũng giúp trên iPhone đời cũ."
+        ],
+        [
+          "Tắt giọng hoa tiêu hoặc nhạc được không?",
+          "Được, Hoa tiêu và Nhạc đều có công tắc trong Cài đặt."
+        ]
+      ]
+    }
+  }
+}
